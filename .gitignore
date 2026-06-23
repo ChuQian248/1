@@ -1,0 +1,28 @@
+# Keil MDK build artifacts
+*.uvguix.*
+Objects/
+Listings/
+*.axf
+*.elf
+*.hex
+*.bin
+*.lst
+*.map
+*.o
+
+# IDE files
+.vs/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Proteus files
+*.pdsprj.*
+*.PWI
+*.CMP
+*.DSN~
+
+# OS
+.DS_Store
+Thumbs.db
